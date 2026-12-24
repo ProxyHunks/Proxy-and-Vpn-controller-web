@@ -3,7 +3,7 @@ import Art from './Art';
 import { MENU, PAGES } from './data';
 
 const EMAIL = 'support@proxyhunks.xyz';
-const ACCESS = `mailto:${EMAIL}?subject=Early%20access`;
+const APK_DOWNLOAD = '/downloads/proxy-vpn-controller.apk';
 
 const steps = [
   ['Add a server', 'Paste your proxy details or type them in.'],
@@ -123,7 +123,7 @@ export default function App() {
           <p className="mx-auto mb-9 mt-6 max-w-md text-lg text-neutral-400">
             One tap connects your Android phone through a SOCKS5 or HTTP server.
           </p>
-          <a href={ACCESS} className={`${CTA} bg-white text-black hover:bg-neutral-300`}>Ask for early access</a>
+          <a href={APK_DOWNLOAD} download="Proxy and vpn controller.apk" className={`${CTA} bg-white text-black hover:bg-neutral-300`}>Download early access APK</a>
           <div className="mx-auto mt-20 flex max-w-4xl items-start justify-center gap-8">
             <Phone src="/profiles.jpg" alt="Saved proxy profiles" className="mt-16 hidden max-w-56 brightness-60 md:block" />
             <Phone src="/home.jpg" alt="Home screen while connected" className="max-w-72" />
@@ -184,8 +184,8 @@ export default function App() {
         <section className="mx-auto mt-28 max-w-6xl px-6">
           <div className="rounded-[2.5rem] bg-white px-6 py-16 text-center text-black">
             <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">Be first to try it</h2>
-            <p className="mb-8 mt-3 text-neutral-600">Ask for early access by email.</p>
-            <a href={ACCESS} className={`${CTA} bg-black text-white`}>Ask for early access</a>
+            <p className="mb-8 mt-3 text-neutral-600">Download the Android app package.</p>
+            <a href={APK_DOWNLOAD} download="Proxy and vpn controller.apk" className={`${CTA} bg-black text-white`}>Download early access APK</a>
           </div>
         </section>
       </main>
